@@ -98558,5 +98558,35 @@
     "characteristic": "Standard",
     "songCategory": 1,
     "starScoreSaber": 8.4600000381469727
+  },
+  {
+    "name": "Parallel Universe Shifter",
+    "beatLeaderID": "53f63xx91",
+    "hash": "88D0FCB5C1D4832D53F5B2201A8ED0E5CF97644A",
+    "difficulty": "9",
+    "characteristic": "Standard",
+    "songCategory": 16,
+    "starBeatLeader": 13.469364166259766,
+    "starAccBeatLeader": 14.099465370178223,
+    "starPassBeatLeader": 13.577156066894531,
+    "starTechBeatLeader": 11.375349044799805
+  },
+  {
+    "name": "Insight",
+    "scoreSaberID": "2256144",
+    "hash": "CE71C604224C04302951662E1B303B8FD493FDE8",
+    "difficulty": "7",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 6.429999828338623
+  },
+  {
+    "name": "Strongholds",
+    "scoreSaberID": "2254945",
+    "hash": "E2718D6F753DE582E19E10D55ECF3564923AD9C2",
+    "difficulty": "3",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 4.320000171661377
   }
 ]
