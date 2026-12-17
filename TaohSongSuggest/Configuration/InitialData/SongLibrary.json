@@ -99107,5 +99107,50 @@
     "characteristic": "Standard",
     "songCategory": 1,
     "starScoreSaber": 5.5399999618530273
+  },
+  {
+    "name": "Xroniàl Xéro",
+    "scoreSaberID": "2267714",
+    "hash": "15FB6D9DAEFE776296FE94A54C158BB8E88752B6",
+    "difficulty": "9",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 13.239999771118164
+  },
+  {
+    "name": "FACE OF DEATH",
+    "scoreSaberID": "2259823",
+    "hash": "FAD391843B7CE7DD288B2519CBCC1FADEB7F7FDC",
+    "difficulty": "7",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 9.369999885559082
+  },
+  {
+    "name": "Yamiaka Steroid",
+    "scoreSaberID": "2266989",
+    "hash": "341CB8A5145127C39139D94BD05E93D3ACB3A229",
+    "difficulty": "9",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 10.279999732971191
+  },
+  {
+    "name": "ERROR CODE",
+    "scoreSaberID": "2267020",
+    "hash": "C987BACADE0A5E231FFDFEA5D16875895CB868C6",
+    "difficulty": "7",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 7.320000171661377
+  },
+  {
+    "name": "SUPERGLIDE",
+    "scoreSaberID": "2267095",
+    "hash": "91A65B21DF0EDD5B52AF29579907B5A6AC60B7F4",
+    "difficulty": "5",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 4.0399999618530273
   }
 ]
