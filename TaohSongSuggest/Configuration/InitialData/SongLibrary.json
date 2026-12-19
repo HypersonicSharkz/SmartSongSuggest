@@ -99152,5 +99152,23 @@
     "characteristic": "Standard",
     "songCategory": 1,
     "starScoreSaber": 4.0399999618530273
+  },
+  {
+    "name": "TWINTURBO303",
+    "scoreSaberID": "2260187",
+    "hash": "7334F2EC99AE6B4809379EC4DB630ED8E165FA5D",
+    "difficulty": "1",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 4.7899999618530273
+  },
+  {
+    "name": "TWINTURBO303",
+    "scoreSaberID": "2260189",
+    "hash": "7334F2EC99AE6B4809379EC4DB630ED8E165FA5D",
+    "difficulty": "5",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 9.8299999237060547
   }
 ]
