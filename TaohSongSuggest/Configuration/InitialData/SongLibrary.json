@@ -24348,7 +24348,7 @@
     "difficulty": "3",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 3.9700000286102295,
+    "starScoreSaber": 4.2,
     "complexityAutoBalancer": 4.78
   },
   {
@@ -48113,7 +48113,7 @@
     "difficulty": "1",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 2.31,
+    "starScoreSaber": 2.3,
     "complexityAutoBalancer": 4.28
   },
   {
@@ -66649,7 +66649,7 @@
     "difficulty": "1",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 4.4499998092651367,
+    "starScoreSaber": 2.81,
     "complexityAutoBalancer": 4.82
   },
   {
@@ -67923,7 +67923,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 12.01,
+    "starScoreSaber": 12.07,
     "complexityAutoBalancer": 8.23
   },
   {
@@ -69562,7 +69562,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.37,
+    "starScoreSaber": 10.45,
     "complexityAutoBalancer": 8.01
   },
   {
@@ -69572,7 +69572,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 11.57,
+    "starScoreSaber": 11.58,
     "complexityAutoBalancer": 8.48
   },
   {
@@ -90058,7 +90058,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 10.97
+    "starScoreSaber": 11.13
   },
   {
     "name": "Rock It",
@@ -90132,7 +90132,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.34
+    "starScoreSaber": 9.35
   },
   {
     "name": "Bad Apple!!",
@@ -91524,7 +91524,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 12.04
+    "starScoreSaber": 12.07
   },
   {
     "name": "Chinchin 2018",
@@ -92184,7 +92184,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 10.52
+    "starScoreSaber": 10.56
   },
   {
     "name": "Bonus Stage",
@@ -94437,7 +94437,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 10.79
+    "starScoreSaber": 10.89
   },
   {
     "name": "Cherry Pop",
@@ -98881,7 +98881,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 11.83
+    "starScoreSaber": 11.94
   },
   {
     "name": "Corrupted Paywall",
@@ -99179,5 +99179,23 @@
     "characteristic": "Standard",
     "songCategory": 1,
     "starScoreSaber": 7.89
+  },
+  {
+    "name": "Ga Dan!",
+    "scoreSaberID": "2266979",
+    "hash": "8AC8582B94445E0C0E0BDF49FD174C394C1DD98F",
+    "difficulty": "7",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 4.26
+  },
+  {
+    "name": "ERROR CODE",
+    "scoreSaberID": "2267019",
+    "hash": "C987BACADE0A5E231FFDFEA5D16875895CB868C6",
+    "difficulty": "5",
+    "characteristic": "Standard",
+    "songCategory": 1,
+    "starScoreSaber": 4.17
   }
 ]
