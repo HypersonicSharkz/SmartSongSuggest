@@ -9796,7 +9796,7 @@
     "difficulty": "1",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 3.4900000095367432,
+    "starScoreSaber": 2.54,
     "starBeatLeader": 3.5156576633453369,
     "starAccBeatLeader": 3.9538199901580811,
     "starPassBeatLeader": 0.42559313774108887,
@@ -99197,5 +99197,53 @@
     "characteristic": "Standard",
     "songCategory": 1,
     "starScoreSaber": 4.13
+  },
+  {
+    "name": "Igallta",
+    "beatLeaderID": "4c007xxxx91",
+    "hash": "21188327B3132DC86520266314D2DAFD6779B250",
+    "difficulty": "9",
+    "characteristic": "Standard",
+    "songCategory": 16,
+    "starBeatLeader": 10.859360694885254,
+    "starAccBeatLeader": 12.200234413146973,
+    "starPassBeatLeader": 7.9473810195922852,
+    "starTechBeatLeader": 9.5116186141967773
+  },
+  {
+    "name": "Igallta",
+    "beatLeaderID": "4c007xxxx71",
+    "hash": "21188327B3132DC86520266314D2DAFD6779B250",
+    "difficulty": "7",
+    "characteristic": "Standard",
+    "songCategory": 16,
+    "starBeatLeader": 8.6943578720092773,
+    "starAccBeatLeader": 9.9007549285888672,
+    "starPassBeatLeader": 7.0607304573059082,
+    "starTechBeatLeader": 5.8255786895751953
+  },
+  {
+    "name": "Igallta",
+    "beatLeaderID": "4c007xxxx51",
+    "hash": "21188327B3132DC86520266314D2DAFD6779B250",
+    "difficulty": "5",
+    "characteristic": "Standard",
+    "songCategory": 16,
+    "starBeatLeader": 6.56492280960083,
+    "starAccBeatLeader": 7.6526036262512207,
+    "starPassBeatLeader": 3.7145957946777344,
+    "starTechBeatLeader": 3.7392880916595459
+  },
+  {
+    "name": "Igallta",
+    "beatLeaderID": "4c007xxxx31",
+    "hash": "21188327B3132DC86520266314D2DAFD6779B250",
+    "difficulty": "3",
+    "characteristic": "Standard",
+    "songCategory": 16,
+    "starBeatLeader": 4.6060986518859863,
+    "starAccBeatLeader": 5.1607437133789062,
+    "starPassBeatLeader": 1.8434951305389404,
+    "starTechBeatLeader": 1.9773294925689697
   }
 ]
