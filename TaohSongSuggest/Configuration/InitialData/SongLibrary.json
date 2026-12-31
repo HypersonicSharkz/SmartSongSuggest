@@ -31,7 +31,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.5,
+    "starScoreSaber": 10.56,
     "complexityAutoBalancer": 7.93
   },
   {
@@ -126,7 +126,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.6,
+    "starScoreSaber": 10.63,
     "complexityAutoBalancer": 7.9
   },
   {
@@ -146,7 +146,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.71,
+    "starScoreSaber": 9.8,
     "complexityAutoBalancer": 7.64
   },
   {
@@ -176,7 +176,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.56,
+    "starScoreSaber": 10.58,
     "complexityAutoBalancer": 7.87
   },
   {
@@ -291,7 +291,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 11.0,
+    "starScoreSaber": 11.03,
     "complexityAutoBalancer": 8.09
   },
   {
@@ -536,7 +536,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.52,
+    "starScoreSaber": 9.53,
     "complexityAutoBalancer": 7.99
   },
   {
@@ -781,7 +781,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.91,
+    "starScoreSaber": 9.96,
     "complexityAutoBalancer": 7.79
   },
   {
@@ -842,7 +842,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.85,
+    "starScoreSaber": 8.88,
     "starBeatLeader": 9.8813037872314453,
     "starAccBeatLeader": 11.423032760620117,
     "starPassBeatLeader": 7.4657325744628906,
@@ -1121,7 +1121,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.37,
+    "starScoreSaber": 10.39,
     "complexityAutoBalancer": 7.83
   },
   {
@@ -1351,7 +1351,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.64,
+    "starScoreSaber": 10.68,
     "complexityAutoBalancer": 8.03
   },
   {
@@ -1662,7 +1662,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.74,
+    "starScoreSaber": 8.76,
     "complexityAutoBalancer": 7.75
   },
   {
@@ -2015,7 +2015,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.04,
+    "starScoreSaber": 9.05,
     "complexityAutoBalancer": 7.69
   },
   {
@@ -2270,7 +2270,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.74,
+    "starScoreSaber": 9.75,
     "complexityAutoBalancer": 7.9
   },
   {
@@ -2301,7 +2301,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.87,
+    "starScoreSaber": 9.89,
     "starBeatLeader": 10.533987998962402,
     "starAccBeatLeader": 12.21036434173584,
     "starPassBeatLeader": 7.975771427154541,
@@ -2315,7 +2315,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.83,
+    "starScoreSaber": 9.84,
     "complexityAutoBalancer": 7.75
   },
   {
@@ -2326,7 +2326,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.75,
+    "starScoreSaber": 9.77,
     "starBeatLeader": 10.479491233825684,
     "starAccBeatLeader": 12.384587287902832,
     "starPassBeatLeader": 8.2477035522460938,
@@ -2761,7 +2761,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 8.98,
     "starBeatLeader": 9.6481523513793945,
     "starAccBeatLeader": 11.160147666931152,
     "starPassBeatLeader": 8.03023624420166,
@@ -3062,7 +3062,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 11.33,
+    "starScoreSaber": 11.34,
     "starBeatLeader": 11.987184524536133,
     "starAccBeatLeader": 13.967164039611816,
     "starPassBeatLeader": 9.7245073318481445,
@@ -3077,7 +3077,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.85,
+    "starScoreSaber": 9.92,
     "starBeatLeader": 10.635665893554688,
     "starAccBeatLeader": 12.907539367675781,
     "starPassBeatLeader": 6.2677516937255859,
@@ -3246,7 +3246,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.75,
+    "starScoreSaber": 8.8,
     "complexityAutoBalancer": 7.57
   },
   {
@@ -3316,7 +3316,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.36,
+    "starScoreSaber": 8.37,
     "complexityAutoBalancer": 7.36
   },
   {
@@ -3352,7 +3352,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 11.78,
+    "starScoreSaber": 11.79,
     "starBeatLeader": 12.469040870666504,
     "starAccBeatLeader": 14.433615684509277,
     "starPassBeatLeader": 10.031432151794434,
@@ -3731,7 +3731,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.15,
+    "starScoreSaber": 8.16,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -3756,7 +3756,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.61,
+    "starScoreSaber": 8.68,
     "complexityAutoBalancer": 7.5
   },
   {
@@ -3786,7 +3786,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.18,
+    "starScoreSaber": 10.21,
     "complexityAutoBalancer": 7.93
   },
   {
@@ -3796,7 +3796,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.48,
+    "starScoreSaber": 8.5,
     "complexityAutoBalancer": 7.54
   },
   {
@@ -4016,7 +4016,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.84,
+    "starScoreSaber": 8.88,
     "complexityAutoBalancer": 7.76
   },
   {
@@ -4198,7 +4198,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.58,
+    "starScoreSaber": 8.59,
     "starBeatLeader": 9.5539712905883789,
     "starAccBeatLeader": 11.725605964660645,
     "starPassBeatLeader": 6.5984134674072266,
@@ -4622,7 +4622,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.63,
+    "starScoreSaber": 8.66,
     "complexityAutoBalancer": 7.63
   },
   {
@@ -4658,7 +4658,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.17,
+    "starScoreSaber": 9.19,
     "starBeatLeader": 9.83329963684082,
     "starAccBeatLeader": 11.427923202514648,
     "starPassBeatLeader": 7.036719799041748,
@@ -5087,7 +5087,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.12,
+    "starScoreSaber": 9.15,
     "complexityAutoBalancer": 7.69
   },
   {
@@ -5203,7 +5203,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 11.78,
+    "starScoreSaber": 11.83,
     "starBeatLeader": 12.323543548583984,
     "starAccBeatLeader": 13.969894409179688,
     "starPassBeatLeader": 12.191731452941895,
@@ -5678,7 +5678,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.22,
+    "starScoreSaber": 9.26,
     "complexityAutoBalancer": 7.96
   },
   {
@@ -5743,7 +5743,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.26,
+    "starScoreSaber": 8.27,
     "complexityAutoBalancer": 7.71
   },
   {
@@ -5799,7 +5799,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.16,
+    "starScoreSaber": 9.17,
     "starBeatLeader": 10.211390495300293,
     "starAccBeatLeader": 12.384491920471191,
     "starPassBeatLeader": 6.3534674644470215,
@@ -5838,7 +5838,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.17,
+    "starScoreSaber": 10.24,
     "complexityAutoBalancer": 7.9
   },
   {
@@ -6059,7 +6059,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.75,
+    "starScoreSaber": 9.77,
     "complexityAutoBalancer": 7.96
   },
   {
@@ -6145,7 +6145,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.58,
+    "starScoreSaber": 9.59,
     "starBeatLeader": 10.235761642456055,
     "starAccBeatLeader": 11.732582092285156,
     "starPassBeatLeader": 8.3563547134399414,
@@ -6194,7 +6194,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.27,
+    "starScoreSaber": 9.28,
     "complexityAutoBalancer": 7.81
   },
   {
@@ -6330,7 +6330,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.1,
+    "starScoreSaber": 10.12,
     "complexityAutoBalancer": 8.07
   },
   {
@@ -6401,7 +6401,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.75,
+    "starScoreSaber": 8.76,
     "starBeatLeader": 9.39273452758789,
     "starAccBeatLeader": 11.65753173828125,
     "starPassBeatLeader": 5.7997550964355469,
@@ -6717,7 +6717,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.92,
+    "starScoreSaber": 8.93,
     "starBeatLeader": 9.3688926696777344,
     "starAccBeatLeader": 10.822725296020508,
     "starPassBeatLeader": 8.177729606628418,
@@ -6887,7 +6887,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 8.98,
     "starBeatLeader": 10.284856796264648,
     "starAccBeatLeader": 12.075206756591797,
     "starPassBeatLeader": 7.962526798248291,
@@ -7238,7 +7238,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.19,
+    "starScoreSaber": 8.2,
     "starBeatLeader": 8.7823295593261719,
     "starAccBeatLeader": 10.092448234558106,
     "starPassBeatLeader": 7.0445952415466309,
@@ -7474,7 +7474,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.05,
+    "starScoreSaber": 10.11,
     "starBeatLeader": 10.833713531494141,
     "starAccBeatLeader": 12.643394470214844,
     "starPassBeatLeader": 11.224322319030762,
@@ -7955,7 +7955,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.05,
+    "starScoreSaber": 10.07,
     "starBeatLeader": 10.731698036193848,
     "starAccBeatLeader": 13.053178787231445,
     "starPassBeatLeader": 7.1896882057189941,
@@ -8150,7 +8150,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.73,
+    "starScoreSaber": 8.77,
     "starBeatLeader": 9.8824615478515625,
     "starAccBeatLeader": 11.434246063232422,
     "starPassBeatLeader": 8.1341571807861328,
@@ -8250,7 +8250,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.09,
+    "starScoreSaber": 9.14,
     "starBeatLeader": 10.181674957275391,
     "starAccBeatLeader": 12.324848175048828,
     "starPassBeatLeader": 7.6169114112854,
@@ -8466,7 +8466,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.57,
+    "starScoreSaber": 9.63,
     "starBeatLeader": 10.393121719360352,
     "starAccBeatLeader": 12.339173316955566,
     "starPassBeatLeader": 7.7699270248413086,
@@ -8481,7 +8481,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.1,
+    "starScoreSaber": 8.11,
     "starBeatLeader": 9.0275230407714844,
     "starAccBeatLeader": 10.714279174804688,
     "starPassBeatLeader": 6.684302806854248,
@@ -8560,7 +8560,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 11.55,
+    "starScoreSaber": 11.63,
     "complexityAutoBalancer": 8.06
   },
   {
@@ -8570,7 +8570,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.2,
+    "starScoreSaber": 9.23,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -8721,7 +8721,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.0,
+    "starScoreSaber": 9.06,
     "starBeatLeader": 9.8913898468017578,
     "starAccBeatLeader": 11.826210975646973,
     "starPassBeatLeader": 7.1729640960693359,
@@ -8766,7 +8766,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.56,
+    "starScoreSaber": 8.58,
     "starBeatLeader": 9.1699609756469727,
     "starAccBeatLeader": 10.878631591796875,
     "starPassBeatLeader": 5.7036819458007812,
@@ -8796,7 +8796,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 8.99,
     "starBeatLeader": 9.8194646835327148,
     "starAccBeatLeader": 11.971923828125,
     "starPassBeatLeader": 6.4850845336914062,
@@ -9201,7 +9201,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.92,
+    "starScoreSaber": 8.98,
     "starBeatLeader": 9.5180950164794922,
     "starAccBeatLeader": 11.636192321777344,
     "starPassBeatLeader": 6.5140914916992188,
@@ -10012,7 +10012,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.67,
+    "starScoreSaber": 9.69,
     "starBeatLeader": 10.784281730651856,
     "starAccBeatLeader": 12.662802696228027,
     "starPassBeatLeader": 8.93533992767334,
@@ -10027,7 +10027,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.51,
+    "starScoreSaber": 9.55,
     "starBeatLeader": 10.513388633728027,
     "starAccBeatLeader": 12.603036880493164,
     "starPassBeatLeader": 7.8032984733581543,
@@ -10434,7 +10434,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.75,
+    "starScoreSaber": 9.79,
     "starBeatLeader": 10.577921867370606,
     "starAccBeatLeader": 12.358088493347168,
     "starPassBeatLeader": 8.681849479675293,
@@ -10735,7 +10735,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.48,
+    "starScoreSaber": 10.5,
     "starBeatLeader": 11.050764083862305,
     "starAccBeatLeader": 12.955801010131836,
     "starPassBeatLeader": 8.0453557968139648,
@@ -10870,7 +10870,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.25,
+    "starScoreSaber": 9.31,
     "starBeatLeader": 10.270262718200684,
     "starAccBeatLeader": 12.375722885131836,
     "starPassBeatLeader": 7.2420883178710938,
@@ -11358,7 +11358,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.41,
+    "starScoreSaber": 9.42,
     "complexityAutoBalancer": 7.85
   },
   {
@@ -11369,7 +11369,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.71,
+    "starScoreSaber": 9.72,
     "starBeatLeader": 10.293068885803223,
     "starAccBeatLeader": 12.166047096252441,
     "starPassBeatLeader": 7.1548452377319336,
@@ -11608,7 +11608,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.68,
+    "starScoreSaber": 9.69,
     "complexityAutoBalancer": 7.92
   },
   {
@@ -11725,7 +11725,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.5,
+    "starScoreSaber": 10.51,
     "starBeatLeader": 11.272157669067383,
     "starAccBeatLeader": 12.957075119018555,
     "starPassBeatLeader": 10.32426643371582,
@@ -11740,7 +11740,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.12,
+    "starScoreSaber": 9.14,
     "starBeatLeader": 10.123595237731934,
     "starAccBeatLeader": 12.62484073638916,
     "starPassBeatLeader": 5.062192440032959,
@@ -11895,7 +11895,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.11,
+    "starScoreSaber": 9.13,
     "starBeatLeader": 10.163166999816895,
     "starAccBeatLeader": 12.10573673248291,
     "starPassBeatLeader": 7.1866226196289062,
@@ -12030,7 +12030,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.64,
+    "starScoreSaber": 9.66,
     "starBeatLeader": 10.369251251220703,
     "starAccBeatLeader": 12.431973457336426,
     "starPassBeatLeader": 7.4587011337280273,
@@ -12406,7 +12406,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.95,
+    "starScoreSaber": 8.96,
     "starBeatLeader": 9.7432060241699219,
     "starAccBeatLeader": 11.93084716796875,
     "starPassBeatLeader": 5.4223847389221191,
@@ -12420,7 +12420,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.95,
+    "starScoreSaber": 8.96,
     "complexityAutoBalancer": 7.64
   },
   {
@@ -12601,7 +12601,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 9.02,
     "starBeatLeader": 9.88532543182373,
     "starAccBeatLeader": 11.718272209167481,
     "starPassBeatLeader": 7.9103636741638184,
@@ -13036,7 +13036,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.51,
+    "starScoreSaber": 9.53,
     "complexityAutoBalancer": 7.73
   },
   {
@@ -13047,7 +13047,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.36,
+    "starScoreSaber": 8.38,
     "starBeatLeader": 9.2730016708374023,
     "starAccBeatLeader": 10.974885940551758,
     "starPassBeatLeader": 7.0878787040710449,
@@ -13062,7 +13062,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 9.02,
     "starBeatLeader": 10.150031089782715,
     "starAccBeatLeader": 11.831446647644043,
     "starPassBeatLeader": 7.7978105545043945,
@@ -13488,7 +13488,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.06,
+    "starScoreSaber": 9.07,
     "starBeatLeader": 10.42546558380127,
     "starAccBeatLeader": 12.521936416625977,
     "starPassBeatLeader": 8.5230941772460938,
@@ -14239,7 +14239,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.38,
+    "starScoreSaber": 9.4,
     "starBeatLeader": 10.117852210998535,
     "starAccBeatLeader": 11.925966262817383,
     "starPassBeatLeader": 7.1614079475402832,
@@ -14585,7 +14585,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.97,
+    "starScoreSaber": 10.98,
     "starBeatLeader": 11.885663986206055,
     "starAccBeatLeader": 13.812700271606445,
     "starPassBeatLeader": 9.74868392944336,
@@ -14937,7 +14937,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.29,
+    "starScoreSaber": 9.34,
     "starBeatLeader": 9.941741943359375,
     "starAccBeatLeader": 11.992337226867676,
     "starPassBeatLeader": 6.80087947845459,
@@ -15072,7 +15072,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.04,
+    "starScoreSaber": 8.06,
     "starBeatLeader": 9.1825313568115234,
     "starAccBeatLeader": 11.101235389709473,
     "starPassBeatLeader": 6.6568760871887207,
@@ -15223,7 +15223,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.68,
+    "starScoreSaber": 8.74,
     "starBeatLeader": 9.7020549774169922,
     "starAccBeatLeader": 11.399802207946777,
     "starPassBeatLeader": 6.6349029541015625,
@@ -15579,7 +15579,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.94,
+    "starScoreSaber": 8.95,
     "starBeatLeader": 9.7534971237182617,
     "starAccBeatLeader": 11.488934516906738,
     "starPassBeatLeader": 6.0766611099243164,
@@ -15664,7 +15664,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.88,
+    "starScoreSaber": 7.89,
     "starBeatLeader": 8.4195137023925781,
     "starAccBeatLeader": 10.106459617614746,
     "starPassBeatLeader": 5.3641824722290039,
@@ -15989,7 +15989,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.54,
+    "starScoreSaber": 9.55,
     "starBeatLeader": 10.84830379486084,
     "starAccBeatLeader": 12.742740631103516,
     "starPassBeatLeader": 7.9603734016418457,
@@ -16366,7 +16366,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.69,
+    "starScoreSaber": 8.72,
     "complexityAutoBalancer": 7.71
   },
   {
@@ -16452,7 +16452,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.79,
+    "starScoreSaber": 8.8,
     "starBeatLeader": 9.4736948013305664,
     "starAccBeatLeader": 11.219376564025879,
     "starPassBeatLeader": 6.4560284614562988,
@@ -16602,7 +16602,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.13,
+    "starScoreSaber": 8.14,
     "starBeatLeader": 8.9129486083984375,
     "starAccBeatLeader": 10.325489044189453,
     "starPassBeatLeader": 7.3892383575439453,
@@ -16617,7 +16617,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.38,
+    "starScoreSaber": 9.44,
     "starBeatLeader": 10.045893669128418,
     "starAccBeatLeader": 11.848730087280273,
     "starPassBeatLeader": 7.4016332626342773,
@@ -17132,7 +17132,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.98,
+    "starScoreSaber": 9.0,
     "starBeatLeader": 9.9717006683349609,
     "starAccBeatLeader": 11.805768013000488,
     "starPassBeatLeader": 6.5014300346374512,
@@ -17147,7 +17147,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.05,
+    "starScoreSaber": 8.06,
     "starBeatLeader": 8.7247133255004883,
     "starAccBeatLeader": 10.380852699279785,
     "starPassBeatLeader": 5.744478702545166,
@@ -17452,7 +17452,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.34,
+    "starScoreSaber": 9.35,
     "starBeatLeader": 10.092667579650879,
     "starAccBeatLeader": 11.550821304321289,
     "starPassBeatLeader": 8.6214609146118164,
@@ -17692,7 +17692,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.49,
+    "starScoreSaber": 10.51,
     "starBeatLeader": 11.105042457580566,
     "starAccBeatLeader": 13.425088882446289,
     "starPassBeatLeader": 6.8707494735717773,
@@ -18660,7 +18660,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.38,
+    "starScoreSaber": 9.42,
     "starBeatLeader": 10.39555549621582,
     "starAccBeatLeader": 12.210338592529297,
     "starPassBeatLeader": 8.099431037902832,
@@ -18710,7 +18710,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.42,
+    "starScoreSaber": 9.45,
     "starBeatLeader": 10.552729606628418,
     "starAccBeatLeader": 12.415354728698731,
     "starPassBeatLeader": 7.8388328552246094,
@@ -18840,7 +18840,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.99,
+    "starScoreSaber": 10.01,
     "starBeatLeader": 10.77061939239502,
     "starAccBeatLeader": 12.58458137512207,
     "starPassBeatLeader": 6.8579039573669434,
@@ -19510,7 +19510,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.29,
+    "starScoreSaber": 9.33,
     "starBeatLeader": 9.9824819564819336,
     "starAccBeatLeader": 11.645467758178711,
     "starPassBeatLeader": 7.9310121536254883,
@@ -19630,7 +19630,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.9,
+    "starScoreSaber": 10.91,
     "starBeatLeader": 11.7027587890625,
     "starAccBeatLeader": 13.529789924621582,
     "starPassBeatLeader": 9.1475248336792,
@@ -19810,7 +19810,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.91,
+    "starScoreSaber": 9.92,
     "starBeatLeader": 10.217121124267578,
     "starAccBeatLeader": 12.00020694732666,
     "starPassBeatLeader": 6.6757650375366211,
@@ -19884,7 +19884,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.77,
+    "starScoreSaber": 8.79,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -19930,7 +19930,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.33,
+    "starScoreSaber": 9.34,
     "starBeatLeader": 10.655282974243164,
     "starAccBeatLeader": 13.038925170898438,
     "starPassBeatLeader": 7.4787845611572266,
@@ -19960,7 +19960,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.06,
+    "starScoreSaber": 9.09,
     "starBeatLeader": 10.360433578491211,
     "starAccBeatLeader": 12.290759086608887,
     "starPassBeatLeader": 8.1706466674804688,
@@ -20197,7 +20197,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.82,
+    "starScoreSaber": 8.83,
     "starBeatLeader": 9.7663326263427734,
     "starAccBeatLeader": 11.444097518920898,
     "starPassBeatLeader": 7.6458463668823242,
@@ -20625,7 +20625,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.42,
+    "starScoreSaber": 8.43,
     "starBeatLeader": 9.50759506225586,
     "starAccBeatLeader": 10.909934997558594,
     "starPassBeatLeader": 8.333857536315918,
@@ -20840,7 +20840,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.87,
+    "starScoreSaber": 7.89,
     "starBeatLeader": 8.7270593643188477,
     "starAccBeatLeader": 10.172052383422852,
     "starPassBeatLeader": 6.7735905647277832,
@@ -20870,7 +20870,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.74,
+    "starScoreSaber": 8.76,
     "starBeatLeader": 9.8572320938110352,
     "starAccBeatLeader": 11.509574890136719,
     "starPassBeatLeader": 7.963343620300293,
@@ -21160,7 +21160,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.32,
+    "starScoreSaber": 9.33,
     "starBeatLeader": 10.373891830444336,
     "starAccBeatLeader": 12.340970993041992,
     "starPassBeatLeader": 6.9688291549682617,
@@ -21326,7 +21326,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.16,
+    "starScoreSaber": 8.17,
     "starBeatLeader": 9.1935014724731445,
     "starAccBeatLeader": 11.241044044494629,
     "starPassBeatLeader": 5.4360132217407227,
@@ -21442,7 +21442,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.4,
+    "starScoreSaber": 8.42,
     "starBeatLeader": 8.96468734741211,
     "starAccBeatLeader": 10.597187042236328,
     "starPassBeatLeader": 6.1208081245422363,
@@ -21909,7 +21909,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.77,
+    "starScoreSaber": 8.8,
     "starBeatLeader": 10.00334358215332,
     "starAccBeatLeader": 11.816712379455566,
     "starPassBeatLeader": 7.0241360664367676,
@@ -21924,7 +21924,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.51,
+    "starScoreSaber": 8.54,
     "starBeatLeader": 9.5547389984130859,
     "starAccBeatLeader": 11.207212448120117,
     "starPassBeatLeader": 6.70969820022583,
@@ -22044,7 +22044,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.66,
+    "starScoreSaber": 10.68,
     "starBeatLeader": 11.276691436767578,
     "starAccBeatLeader": 12.54118824005127,
     "starPassBeatLeader": 12.48801326751709,
@@ -22349,7 +22349,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.77,
+    "starScoreSaber": 9.81,
     "starBeatLeader": 10.721010208129883,
     "starAccBeatLeader": 12.317173004150391,
     "starPassBeatLeader": 8.767909049987793,
@@ -22364,7 +22364,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.44,
+    "starScoreSaber": 8.46,
     "starBeatLeader": 9.3538494110107422,
     "starAccBeatLeader": 11.094107627868652,
     "starPassBeatLeader": 6.4288496971130371,
@@ -22379,7 +22379,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.6,
+    "starScoreSaber": 7.61,
     "starBeatLeader": 7.9832634925842285,
     "starAccBeatLeader": 9.3765373229980469,
     "starPassBeatLeader": 5.5580105781555176,
@@ -23190,7 +23190,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.06,
+    "starScoreSaber": 9.08,
     "starBeatLeader": 10.222475051879883,
     "starAccBeatLeader": 11.9603271484375,
     "starPassBeatLeader": 8.1027307510375977,
@@ -23616,7 +23616,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.44,
+    "starScoreSaber": 8.46,
     "starBeatLeader": 9.3494882583618164,
     "starAccBeatLeader": 11.038459777832031,
     "starPassBeatLeader": 7.0705952644348145,
@@ -23987,7 +23987,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.94,
+    "starScoreSaber": 9.95,
     "complexityAutoBalancer": 7.89
   },
   {
@@ -24184,7 +24184,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.73,
+    "starScoreSaber": 9.76,
     "starBeatLeader": 10.827737808227539,
     "starAccBeatLeader": 12.811868667602539,
     "starPassBeatLeader": 9.2254638671875,
@@ -24418,7 +24418,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.35,
+    "starScoreSaber": 9.38,
     "complexityAutoBalancer": 7.76
   },
   {
@@ -24875,7 +24875,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.42,
+    "starScoreSaber": 8.44,
     "complexityAutoBalancer": 7.65
   },
   {
@@ -25156,7 +25156,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.4,
+    "starScoreSaber": 9.42,
     "starBeatLeader": 10.137434959411621,
     "starAccBeatLeader": 11.694687843322754,
     "starPassBeatLeader": 6.8139338493347168,
@@ -25471,7 +25471,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.77,
+    "starScoreSaber": 9.78,
     "starBeatLeader": 10.57772159576416,
     "starAccBeatLeader": 12.21962833404541,
     "starPassBeatLeader": 8.9031467437744141,
@@ -25641,7 +25641,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.27,
+    "starScoreSaber": 9.31,
     "starBeatLeader": 10.177250862121582,
     "starAccBeatLeader": 12.040366172790527,
     "starPassBeatLeader": 7.79497766494751,
@@ -25807,7 +25807,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.21,
+    "starScoreSaber": 8.23,
     "starBeatLeader": 9.1875534057617188,
     "starAccBeatLeader": 10.668483734130859,
     "starPassBeatLeader": 7.43547248840332,
@@ -26788,7 +26788,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.53,
+    "starScoreSaber": 8.56,
     "starBeatLeader": 9.25393295288086,
     "starAccBeatLeader": 10.754231452941895,
     "starPassBeatLeader": 6.7001147270202637,
@@ -27264,7 +27264,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.27,
+    "starScoreSaber": 9.28,
     "starBeatLeader": 10.028679847717285,
     "starAccBeatLeader": 12.791966438293457,
     "starPassBeatLeader": 9.0828838348388672,
@@ -27599,7 +27599,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.73,
+    "starScoreSaber": 8.76,
     "starBeatLeader": 9.4174985885620117,
     "starAccBeatLeader": 11.149182319641113,
     "starPassBeatLeader": 6.97537088394165,
@@ -27766,7 +27766,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.21,
+    "starScoreSaber": 9.27,
     "starBeatLeader": 9.8582315444946289,
     "starAccBeatLeader": 11.469305992126465,
     "starPassBeatLeader": 8.0414180755615234,
@@ -27921,7 +27921,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.69,
+    "starScoreSaber": 7.7,
     "starBeatLeader": 8.306157112121582,
     "starAccBeatLeader": 9.8210229873657227,
     "starPassBeatLeader": 5.8550662994384766,
@@ -28845,7 +28845,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.14,
+    "starScoreSaber": 9.15,
     "starBeatLeader": 10.097158432006836,
     "starAccBeatLeader": 11.730488777160645,
     "starPassBeatLeader": 6.88262414932251,
@@ -28955,7 +28955,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.63,
+    "starScoreSaber": 8.67,
     "starBeatLeader": 9.4546089172363281,
     "starAccBeatLeader": 10.915132522583008,
     "starPassBeatLeader": 7.0008430480957031,
@@ -29031,7 +29031,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.58,
+    "starScoreSaber": 9.6,
     "starBeatLeader": 10.260979652404785,
     "starAccBeatLeader": 11.859294891357422,
     "starPassBeatLeader": 9.1234378814697266,
@@ -29122,7 +29122,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.57,
+    "starScoreSaber": 8.58,
     "starBeatLeader": 9.4279870986938477,
     "starAccBeatLeader": 10.97336483001709,
     "starPassBeatLeader": 8.1074333190917969,
@@ -29819,7 +29819,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.75,
+    "starScoreSaber": 7.76,
     "starBeatLeader": 8.5248489379882812,
     "starAccBeatLeader": 9.9381122589111328,
     "starPassBeatLeader": 6.2071337699890137,
@@ -29902,7 +29902,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.2,
+    "starScoreSaber": 9.21,
     "starBeatLeader": 10.108591079711914,
     "starAccBeatLeader": 11.755075454711914,
     "starPassBeatLeader": 8.51087474822998,
@@ -30429,7 +30429,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.77,
+    "starScoreSaber": 8.79,
     "starBeatLeader": 9.45957088470459,
     "starAccBeatLeader": 10.782196044921875,
     "starPassBeatLeader": 8.3908376693725586,
@@ -30444,7 +30444,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.38,
+    "starScoreSaber": 8.4,
     "starBeatLeader": 9.0153932571411133,
     "starAccBeatLeader": 10.469640731811523,
     "starPassBeatLeader": 6.5829524993896484,
@@ -31155,7 +31155,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.21,
+    "starScoreSaber": 9.26,
     "starBeatLeader": 10.069792747497559,
     "starAccBeatLeader": 11.939026832580566,
     "starPassBeatLeader": 7.2407436370849609,
@@ -32192,7 +32192,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.24,
+    "starScoreSaber": 9.25,
     "starBeatLeader": 10.088109016418457,
     "starAccBeatLeader": 11.709725379943848,
     "starPassBeatLeader": 8.0289840698242188,
@@ -32778,7 +32778,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.18,
+    "starScoreSaber": 10.2,
     "complexityAutoBalancer": 7.71
   },
   {
@@ -32843,7 +32843,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.76,
+    "starScoreSaber": 9.77,
     "complexityAutoBalancer": 7.85
   },
   {
@@ -32889,7 +32889,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.35,
+    "starScoreSaber": 8.36,
     "starBeatLeader": 9.23539924621582,
     "starAccBeatLeader": 10.691333770751953,
     "starPassBeatLeader": 8.3627376556396484,
@@ -32934,7 +32934,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.5,
+    "starScoreSaber": 8.54,
     "starBeatLeader": 9.6596355438232422,
     "starAccBeatLeader": 11.003531455993652,
     "starPassBeatLeader": 9.0287361145019531,
@@ -33034,7 +33034,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.97,
+    "starScoreSaber": 10.0,
     "starBeatLeader": 10.763849258422852,
     "starAccBeatLeader": 12.524539947509766,
     "starPassBeatLeader": 8.1663417816162109,
@@ -33180,7 +33180,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.37,
+    "starScoreSaber": 9.43,
     "starBeatLeader": 10.142828941345215,
     "starAccBeatLeader": 11.642367362976074,
     "starPassBeatLeader": 8.2183771133422852,
@@ -33848,7 +33848,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.34,
+    "starScoreSaber": 9.37,
     "starBeatLeader": 10.002511024475098,
     "starAccBeatLeader": 10.953235626220703,
     "starPassBeatLeader": 8.2412309646606445,
@@ -33939,7 +33939,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.15,
+    "starScoreSaber": 9.17,
     "starBeatLeader": 10.193230628967285,
     "starAccBeatLeader": 11.961080551147461,
     "starPassBeatLeader": 6.9205293655395508,
@@ -34275,7 +34275,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.68,
+    "starScoreSaber": 8.69,
     "starBeatLeader": 9.2722978591918945,
     "starAccBeatLeader": 10.421543121337891,
     "starPassBeatLeader": 8.1647834777832031,
@@ -34591,7 +34591,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.67,
+    "starScoreSaber": 9.7,
     "starBeatLeader": 10.902623176574707,
     "starAccBeatLeader": 13.238923072814941,
     "starPassBeatLeader": 7.0742702484130859,
@@ -35397,7 +35397,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.94,
+    "starScoreSaber": 7.96,
     "starBeatLeader": 8.910491943359375,
     "starAccBeatLeader": 10.357292175292969,
     "starPassBeatLeader": 7.3583550453186035,
@@ -36189,7 +36189,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.62,
+    "starScoreSaber": 8.63,
     "starBeatLeader": 9.51567554473877,
     "starAccBeatLeader": 10.857793807983398,
     "starPassBeatLeader": 8.5398626327514648,
@@ -36214,7 +36214,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.9,
+    "starScoreSaber": 8.92,
     "starBeatLeader": 9.75646686553955,
     "starAccBeatLeader": 11.942586898803711,
     "starPassBeatLeader": 5.6640720367431641,
@@ -36404,7 +36404,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.03,
+    "starScoreSaber": 8.05,
     "starBeatLeader": 9.2966470718383789,
     "starAccBeatLeader": 10.821820259094238,
     "starPassBeatLeader": 7.2432479858398438,
@@ -36910,7 +36910,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.19,
+    "starScoreSaber": 9.21,
     "starBeatLeader": 10.248422622680664,
     "starAccBeatLeader": 12.062154769897461,
     "starPassBeatLeader": 8.2822303771972656,
@@ -37190,7 +37190,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.65,
+    "starScoreSaber": 8.72,
     "starBeatLeader": 9.6606941223144531,
     "starAccBeatLeader": 11.075637817382813,
     "starPassBeatLeader": 8.1360073089599609,
@@ -38738,7 +38738,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.28,
+    "starScoreSaber": 8.32,
     "starBeatLeader": 9.0720767974853516,
     "starAccBeatLeader": 10.578539848327637,
     "starPassBeatLeader": 6.735328197479248,
@@ -38947,7 +38947,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.35,
+    "starScoreSaber": 9.39,
     "complexityAutoBalancer": 7.83
   },
   {
@@ -39393,7 +39393,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.6,
+    "starScoreSaber": 8.66,
     "starBeatLeader": 9.7600517272949219,
     "starAccBeatLeader": 11.157837867736816,
     "starPassBeatLeader": 8.2998666763305664,
@@ -39523,7 +39523,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.87,
+    "starScoreSaber": 9.88,
     "starBeatLeader": 10.506123542785645,
     "starAccBeatLeader": 11.757778167724609,
     "starPassBeatLeader": 11.051384925842285,
@@ -40607,7 +40607,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.76,
+    "starScoreSaber": 8.79,
     "complexityAutoBalancer": 7.74
   },
   {
@@ -40797,7 +40797,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.49,
+    "starScoreSaber": 8.51,
     "complexityAutoBalancer": 7.57
   },
   {
@@ -40947,7 +40947,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.26,
+    "starScoreSaber": 8.27,
     "complexityAutoBalancer": 7.54
   },
   {
@@ -41168,7 +41168,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.6,
+    "starScoreSaber": 9.63,
     "starBeatLeader": 10.587005615234375,
     "starAccBeatLeader": 12.595243453979492,
     "starPassBeatLeader": 7.274012565612793,
@@ -41779,7 +41779,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.68,
+    "starScoreSaber": 8.71,
     "starBeatLeader": 9.7518463134765625,
     "starAccBeatLeader": 11.079851150512695,
     "starPassBeatLeader": 8.2858762741088867,
@@ -41889,7 +41889,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.28,
+    "starScoreSaber": 9.32,
     "starBeatLeader": 10.116193771362305,
     "starAccBeatLeader": 11.4996337890625,
     "starPassBeatLeader": 8.7062559127807617,
@@ -42089,7 +42089,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.79,
+    "starScoreSaber": 8.83,
     "starBeatLeader": 9.6999282836914062,
     "starAccBeatLeader": 10.808769226074219,
     "starPassBeatLeader": 8.9461288452148438,
@@ -42304,7 +42304,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 7.92,
+    "starScoreSaber": 7.93,
     "starBeatLeader": 8.9481220245361328,
     "starAccBeatLeader": 10.292991638183594,
     "starPassBeatLeader": 8.0798616409301758,
@@ -42419,7 +42419,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.33,
+    "starScoreSaber": 8.34,
     "starBeatLeader": 9.5570621490478516,
     "starAccBeatLeader": 11.05445671081543,
     "starPassBeatLeader": 7.5028777122497559,
@@ -42513,7 +42513,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.49,
+    "starScoreSaber": 8.53,
     "complexityAutoBalancer": 7.52
   },
   {
@@ -42523,7 +42523,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 7.44,
+    "starScoreSaber": 7.45,
     "complexityAutoBalancer": 7.22
   },
   {
@@ -42739,7 +42739,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.8,
+    "starScoreSaber": 8.83,
     "complexityAutoBalancer": 7.69
   },
   {
@@ -43124,7 +43124,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.82,
+    "starScoreSaber": 9.85,
     "complexityAutoBalancer": 7.75
   },
   {
@@ -43144,7 +43144,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.91,
+    "starScoreSaber": 8.93,
     "complexityAutoBalancer": 7.74
   },
   {
@@ -43571,7 +43571,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.19,
+    "starScoreSaber": 9.21,
     "complexityAutoBalancer": 7.74
   },
   {
@@ -43688,7 +43688,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.12,
+    "starScoreSaber": 10.13,
     "starBeatLeader": 10.811858177185059,
     "starAccBeatLeader": 12.454480171203613,
     "starPassBeatLeader": 8.8270454406738281,
@@ -44215,7 +44215,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.01,
+    "starScoreSaber": 8.03,
     "starBeatLeader": 8.7450981140136719,
     "starAccBeatLeader": 10.181651115417481,
     "starPassBeatLeader": 5.9044609069824219,
@@ -44331,7 +44331,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.57,
+    "starScoreSaber": 8.6,
     "complexityAutoBalancer": 7.68
   },
   {
@@ -44712,7 +44712,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.37,
+    "starScoreSaber": 8.38,
     "complexityAutoBalancer": 7.39
   },
   {
@@ -44824,7 +44824,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.65,
+    "starScoreSaber": 8.68,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -44905,7 +44905,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.67,
+    "starScoreSaber": 9.68,
     "starBeatLeader": 10.367547988891602,
     "starAccBeatLeader": 11.732447624206543,
     "starPassBeatLeader": 7.3627109527587891,
@@ -45541,6 +45541,7 @@
   {
     "name": "Guruguru Mero Melody",
     "scoreSaberID": "535252",
+    "beatSaverID": "28348",
     "hash": "D6B72B128630B6CA00630835FC7721EB96D41A5F",
     "difficulty": "9",
     "characteristic": "Standard",
@@ -46699,7 +46700,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.41,
+    "starScoreSaber": 9.47,
     "complexityAutoBalancer": 7.86
   },
   {
@@ -47036,7 +47037,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.04,
+    "starScoreSaber": 9.05,
     "complexityAutoBalancer": 7.78
   },
   {
@@ -47117,7 +47118,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.04,
+    "starScoreSaber": 8.05,
     "starBeatLeader": 8.8794107437133789,
     "starAccBeatLeader": 10.488359451293945,
     "starPassBeatLeader": 6.9316987991333008,
@@ -47283,7 +47284,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.3,
+    "starScoreSaber": 9.35,
     "complexityAutoBalancer": 7.79
   },
   {
@@ -47474,7 +47475,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.65,
+    "starScoreSaber": 8.7,
     "starBeatLeader": 9.2920217514038086,
     "starAccBeatLeader": 11.072541236877441,
     "starPassBeatLeader": 6.4422087669372559,
@@ -47618,7 +47619,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 13.67,
+    "starScoreSaber": 13.63,
     "complexityAutoBalancer": 8.55
   },
   {
@@ -47628,7 +47629,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.99,
+    "starScoreSaber": 10.0,
     "complexityAutoBalancer": 7.96
   },
   {
@@ -47658,7 +47659,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.47,
+    "starScoreSaber": 8.48,
     "complexityAutoBalancer": 7.59
   },
   {
@@ -47774,7 +47775,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.74,
+    "starScoreSaber": 8.77,
     "starBeatLeader": 9.66012954711914,
     "starAccBeatLeader": 11.056818962097168,
     "starPassBeatLeader": 7.8693437576293945,
@@ -48632,7 +48633,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.57,
+    "starScoreSaber": 9.6,
     "starBeatLeader": 10.841080665588379,
     "starAccBeatLeader": 12.488424301147461,
     "starPassBeatLeader": 8.6871776580810547,
@@ -49946,7 +49947,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.1,
+    "starScoreSaber": 9.12,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -49976,7 +49977,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.97,
+    "starScoreSaber": 9.98,
     "complexityAutoBalancer": 8.02
   },
   {
@@ -50002,7 +50003,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.78,
+    "starScoreSaber": 8.81,
     "starBeatLeader": 9.8544921875,
     "starAccBeatLeader": 11.358943939208984,
     "starPassBeatLeader": 7.8874020576477051,
@@ -50076,7 +50077,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.84,
+    "starScoreSaber": 8.89,
     "complexityAutoBalancer": 7.8
   },
   {
@@ -50729,7 +50730,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.24,
+    "starScoreSaber": 9.31,
     "complexityAutoBalancer": 7.73
   },
   {
@@ -51594,7 +51595,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.53,
+    "starScoreSaber": 9.6,
     "complexityAutoBalancer": 7.79
   },
   {
@@ -51912,7 +51913,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.97,
+    "starScoreSaber": 8.98,
     "complexityAutoBalancer": 7.78
   },
   {
@@ -52022,7 +52023,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.61,
+    "starScoreSaber": 9.65,
     "complexityAutoBalancer": 7.93
   },
   {
@@ -52032,7 +52033,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.28,
+    "starScoreSaber": 9.34,
     "complexityAutoBalancer": 7.81
   },
   {
@@ -52294,7 +52295,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.71,
+    "starScoreSaber": 9.75,
     "complexityAutoBalancer": 7.79
   },
   {
@@ -52319,7 +52320,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.93,
+    "starScoreSaber": 10.98,
     "complexityAutoBalancer": 7.94
   },
   {
@@ -52349,7 +52350,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.06,
+    "starScoreSaber": 9.11,
     "complexityAutoBalancer": 7.81
   },
   {
@@ -52439,7 +52440,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.69,
+    "starScoreSaber": 10.74,
     "complexityAutoBalancer": 7.98
   },
   {
@@ -52948,7 +52949,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.06,
+    "starScoreSaber": 10.11,
     "starBeatLeader": 10.836872100830078,
     "starAccBeatLeader": 12.312981605529785,
     "starPassBeatLeader": 8.6042699813842773,
@@ -53018,7 +53019,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.98,
+    "starScoreSaber": 9.0,
     "starBeatLeader": 9.2388906478881836,
     "starAccBeatLeader": 10.409074783325195,
     "starPassBeatLeader": 7.0658459663391113,
@@ -53208,7 +53209,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.3,
+    "starScoreSaber": 10.33,
     "complexityAutoBalancer": 7.68
   },
   {
@@ -53264,7 +53265,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.56,
+    "starScoreSaber": 9.63,
     "starBeatLeader": 11.093445777893066,
     "starAccBeatLeader": 12.755216598510742,
     "starPassBeatLeader": 7.5725107192993164,
@@ -53334,7 +53335,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 10.62,
+    "starScoreSaber": 10.7,
     "starBeatLeader": 11.57540225982666,
     "starAccBeatLeader": 12.586691856384277,
     "starPassBeatLeader": 11.027003288269043,
@@ -53473,7 +53474,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.12,
+    "starScoreSaber": 10.13,
     "complexityAutoBalancer": 7.76
   },
   {
@@ -53663,7 +53664,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.89,
+    "starScoreSaber": 10.94,
     "complexityAutoBalancer": 8.0
   },
   {
@@ -53906,7 +53907,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.74,
+    "starScoreSaber": 9.78,
     "starBeatLeader": 10.208459854125977,
     "starAccBeatLeader": 11.592292785644531,
     "starPassBeatLeader": 7.7380781173706055,
@@ -54198,7 +54199,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.86,
+    "starScoreSaber": 10.88,
     "complexityAutoBalancer": 7.9
   },
   {
@@ -54404,7 +54405,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.68,
+    "starScoreSaber": 9.74,
     "starBeatLeader": 10.378538131713867,
     "starAccBeatLeader": 11.439887046813965,
     "starPassBeatLeader": 8.727116584777832,
@@ -54690,7 +54691,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.29,
+    "starScoreSaber": 9.32,
     "starBeatLeader": 9.3898143768310547,
     "starAccBeatLeader": 10.80217456817627,
     "starPassBeatLeader": 6.4871540069580078,
@@ -54875,7 +54876,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.22,
+    "starScoreSaber": 9.29,
     "starBeatLeader": 10.106314659118652,
     "starAccBeatLeader": 11.721770286560059,
     "starPassBeatLeader": 7.1150131225585938,
@@ -54949,7 +54950,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.55,
+    "starScoreSaber": 10.56,
     "complexityAutoBalancer": 8.04
   },
   {
@@ -55339,7 +55340,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.12,
+    "starScoreSaber": 8.13,
     "complexityAutoBalancer": 7.6
   },
   {
@@ -55349,7 +55350,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 7.86,
+    "starScoreSaber": 7.87,
     "complexityAutoBalancer": 7.38
   },
   {
@@ -55359,7 +55360,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.44,
+    "starScoreSaber": 9.48,
     "complexityAutoBalancer": 8.01
   },
   {
@@ -55650,7 +55651,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.07,
+    "starScoreSaber": 9.08,
     "complexityAutoBalancer": 7.61
   },
   {
@@ -55660,7 +55661,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.04,
+    "starScoreSaber": 9.05,
     "complexityAutoBalancer": 7.67
   },
   {
@@ -55670,7 +55671,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.88,
+    "starScoreSaber": 9.92,
     "complexityAutoBalancer": 7.98
   },
   {
@@ -55700,7 +55701,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.0,
+    "starScoreSaber": 10.02,
     "complexityAutoBalancer": 8.02
   },
   {
@@ -55760,7 +55761,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.43,
+    "starScoreSaber": 9.44,
     "complexityAutoBalancer": 7.85
   },
   {
@@ -58239,7 +58240,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.27,
+    "starScoreSaber": 8.31,
     "complexityAutoBalancer": 7.59
   },
   {
@@ -59381,7 +59382,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 7.97,
+    "starScoreSaber": 7.98,
     "complexityAutoBalancer": 7.18
   },
   {
@@ -60234,7 +60235,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.43,
+    "starScoreSaber": 10.44,
     "complexityAutoBalancer": 7.98
   },
   {
@@ -60658,7 +60659,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.42,
+    "starScoreSaber": 9.44,
     "complexityAutoBalancer": 7.89
   },
   {
@@ -62515,7 +62516,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.82,
+    "starScoreSaber": 10.85,
     "complexityAutoBalancer": 7.95
   },
   {
@@ -63416,7 +63417,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.59,
+    "starScoreSaber": 8.6,
     "complexityAutoBalancer": 7.61
   },
   {
@@ -63456,7 +63457,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.19,
+    "starScoreSaber": 9.2,
     "complexityAutoBalancer": 7.72
   },
   {
@@ -63476,7 +63477,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.49,
+    "starScoreSaber": 8.54,
     "complexityAutoBalancer": 7.64
   },
   {
@@ -63516,7 +63517,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.15,
+    "starScoreSaber": 9.18,
     "complexityAutoBalancer": 7.67
   },
   {
@@ -63546,7 +63547,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.78,
+    "starScoreSaber": 9.81,
     "complexityAutoBalancer": 7.9
   },
   {
@@ -64736,7 +64737,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 13.08,
+    "starScoreSaber": 13.07,
     "complexityAutoBalancer": 8.44
   },
   {
@@ -64766,7 +64767,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.21,
+    "starScoreSaber": 8.23,
     "complexityAutoBalancer": 7.51
   },
   {
@@ -65026,7 +65027,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.5,
+    "starScoreSaber": 8.52,
     "complexityAutoBalancer": 7.61
   },
   {
@@ -65238,7 +65239,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 11.02,
+    "starScoreSaber": 11.05,
     "complexityAutoBalancer": 8.01
   },
   {
@@ -65349,7 +65350,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.38,
+    "starScoreSaber": 8.39,
     "complexityAutoBalancer": 7.52
   },
   {
@@ -65816,7 +65817,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.43,
+    "starScoreSaber": 8.45,
     "starBeatLeader": 8.9571237564086914,
     "starAccBeatLeader": 9.931666374206543,
     "starPassBeatLeader": 9.1792182922363281,
@@ -66334,7 +66335,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 9.41,
+    "starScoreSaber": 9.47,
     "starBeatLeader": 10.055513381958008,
     "starAccBeatLeader": 11.149036407470703,
     "starPassBeatLeader": 8.9778413772583,
@@ -66568,7 +66569,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.69,
+    "starScoreSaber": 8.7,
     "complexityAutoBalancer": 7.66
   },
   {
@@ -66871,7 +66872,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.92,
+    "starScoreSaber": 9.94,
     "complexityAutoBalancer": 7.88
   },
   {
@@ -66901,7 +66902,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 11.73,
+    "starScoreSaber": 11.75,
     "complexityAutoBalancer": 8.27
   },
   {
@@ -67062,7 +67063,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.73,
+    "starScoreSaber": 8.74,
     "complexityAutoBalancer": 7.72
   },
   {
@@ -67188,7 +67189,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 49,
-    "starScoreSaber": 8.69,
+    "starScoreSaber": 8.7,
     "starBeatLeader": 8.9677190780639648,
     "starAccBeatLeader": 10.3008394241333,
     "starPassBeatLeader": 6.515723705291748,
@@ -67510,7 +67511,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.84,
+    "starScoreSaber": 10.88,
     "complexityAutoBalancer": 7.96
   },
   {
@@ -67828,7 +67829,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.27,
+    "starScoreSaber": 9.28,
     "complexityAutoBalancer": 7.49
   },
   {
@@ -67933,7 +67934,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.4,
+    "starScoreSaber": 9.43,
     "complexityAutoBalancer": 7.46
   },
   {
@@ -68073,7 +68074,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.49,
+    "starScoreSaber": 10.53,
     "complexityAutoBalancer": 7.79
   },
   {
@@ -68496,6 +68497,7 @@
   {
     "name": "Pure Evil",
     "scoreSaberID": "649887",
+    "beatSaverID": "454d7",
     "hash": "F692B480D9E553F9D2E66973A846E99148A74E93",
     "difficulty": "3",
     "characteristic": "Standard",
@@ -68560,7 +68562,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.56,
+    "starScoreSaber": 8.61,
     "complexityAutoBalancer": 7.6
   },
   {
@@ -68570,7 +68572,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.19,
+    "starScoreSaber": 9.23,
     "complexityAutoBalancer": 7.7
   },
   {
@@ -69144,7 +69146,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.67,
+    "starScoreSaber": 8.71,
     "complexityAutoBalancer": 7.58
   },
   {
@@ -70088,7 +70090,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.09,
+    "starScoreSaber": 9.16,
     "complexityAutoBalancer": 7.58
   },
   {
@@ -70179,7 +70181,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 10.23,
+    "starScoreSaber": 10.24,
     "complexityAutoBalancer": 7.86
   },
   {
@@ -70426,7 +70428,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.98,
+    "starScoreSaber": 8.99,
     "complexityAutoBalancer": 7.49
   },
   {
@@ -70466,7 +70468,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.69,
+    "starScoreSaber": 9.72,
     "complexityAutoBalancer": 7.86
   },
   {
@@ -70700,7 +70702,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 9.19,
+    "starScoreSaber": 9.24,
     "complexityAutoBalancer": 7.72
   },
   {
@@ -70972,7 +70974,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.41,
+    "starScoreSaber": 8.43,
     "complexityAutoBalancer": 7.43
   },
   {
@@ -87392,7 +87394,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 13.25,
+    "starScoreSaber": 13.1,
     "complexityAutoBalancer": 8.37
   },
   {
@@ -88626,7 +88628,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.14,
+    "starScoreSaber": 8.16,
     "complexityAutoBalancer": 7.35
   },
   {
@@ -88908,7 +88910,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 8.54,
+    "starScoreSaber": 8.56,
     "complexityAutoBalancer": 7.57
   },
   {
@@ -89081,7 +89083,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 33,
-    "starScoreSaber": 13.08,
+    "starScoreSaber": 13.04,
     "complexityAutoBalancer": 8.6
   },
   {
@@ -90270,7 +90272,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.63
+    "starScoreSaber": 9.66
   },
   {
     "name": "Computer Cornflakes",
@@ -90387,7 +90389,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.63
+    "starScoreSaber": 8.66
   },
   {
     "name": "Party People",
@@ -90613,7 +90615,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.89
+    "starScoreSaber": 8.91
   },
   {
     "name": "Crack",
@@ -90804,7 +90806,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.0
+    "starScoreSaber": 9.01
   },
   {
     "name": "MEMORY SURGE",
@@ -92031,7 +92033,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.0
+    "starScoreSaber": 8.05
   },
   {
     "name": "LOVE LOVE SWEET SONG",
@@ -92049,7 +92051,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.24
+    "starScoreSaber": 8.26
   },
   {
     "name": "Ruin in Cascade",
@@ -92284,7 +92286,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 10.85
+    "starScoreSaber": 11.02
   },
   {
     "name": "Revolver",
@@ -92412,7 +92414,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 7.98
+    "starScoreSaber": 7.99
   },
   {
     "name": "Night of Knights",
@@ -92421,7 +92423,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.74
+    "starScoreSaber": 9.78
   },
   {
     "name": "Deeper",
@@ -92697,6 +92699,7 @@
   {
     "name": "G.G.S.B.N.D.S.",
     "scoreSaberID": "687884",
+    "beatSaverID": "4a52f",
     "hash": "D3BBEDF0C17678CAD240AEFEFDB79E733F11D33D",
     "difficulty": "1",
     "characteristic": "Standard",
@@ -92719,7 +92722,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.1
+    "starScoreSaber": 9.11
   },
   {
     "name": "G.G.S.B.N.D.S.",
@@ -93555,7 +93558,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.59
+    "starScoreSaber": 8.66
   },
   {
     "name": "Shin-Jikan Sensou",
@@ -94428,7 +94431,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.99
+    "starScoreSaber": 10.02
   },
   {
     "name": "Pixel Perfect",
@@ -95936,7 +95939,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 13.89
+    "starScoreSaber": 13.86
   },
   {
     "name": "Archive of Youth",
@@ -96017,7 +96020,7 @@
     "difficulty": "5",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.44
+    "starScoreSaber": 8.45
   },
   {
     "name": "Enigma II",
@@ -96254,7 +96257,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 8.37
+    "starScoreSaber": 8.41
   },
   {
     "name": "Anomaly",
@@ -96708,7 +96711,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.0
+    "starScoreSaber": 9.03
   },
   {
     "name": "Cyaegha",
@@ -97179,7 +97182,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 12.83
+    "starScoreSaber": 12.8
   },
   {
     "name": "Gee",
@@ -97242,7 +97245,7 @@
     "difficulty": "9",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 12.08
+    "starScoreSaber": 12.12
   },
   {
     "name": "Donut Hole",
@@ -99012,6 +99015,7 @@
   {
     "name": "Looping the Rooms",
     "scoreSaberID": "2256501",
+    "beatSaverID": "4efb8",
     "hash": "F9C8722549EE0F3928B1982BCEEAE3ED74FDFCBB",
     "difficulty": "7",
     "characteristic": "Standard",
@@ -99043,7 +99047,7 @@
     "difficulty": "7",
     "characteristic": "Standard",
     "songCategory": 1,
-    "starScoreSaber": 9.07
+    "starScoreSaber": 9.12
   },
   {
     "name": "SUPERGLIDE",
